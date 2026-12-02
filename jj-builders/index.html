@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JJ Builders and Developers · Apartments in Thiruvananthapuram</title>
+<meta name="description" content="JJ Builders and Developers builds quality apartments in Thiruvananthapuram. New launch: JJ Vistara, 84 ultra-luxury 2 & 3 BHK apartments near KIMS Hospital.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/vistara-dusk.webp" imagesrcset="img/vistara-dusk-800.webp 800w, img/vistara-dusk.webp 1600w" imagesizes="100vw">
+<style>
+:root{
+  --maroon:#8b1a3a;--maroon-d:#6a1029;--ink:#1c1a1d;--muted:#5c585e;--line:#e3e0e2;--line-strong:#cfcbce;--soft:#f4f2f3;--paper:#fff;
+  --night:#151215;--hero-bg:#2a2230;--accent-soft:#f0b7c7;--danger:#b3261e;--on-dark:rgba(255,255,255,.8);--on-dark-line:rgba(255,255,255,.18);
+  --ease-out:cubic-bezier(.23,1,.32,1);--ease-arrive:cubic-bezier(.16,1,.3,1);--ease-drawer:cubic-bezier(.32,.72,0,1);
+  --gut:max(5vw,16px);--max:1200px;--head:72px;
+}
+@font-face{font-family:"Marcellus Fallback";src:local("Georgia");size-adjust:104%;ascent-override:90%}
+@font-face{font-family:"Figtree Fallback";src:local("Arial");size-adjust:97%;ascent-override:98%;descent-override:25.8%;line-gap-override:0%}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 12px);-webkit-text-size-adjust:100%;scrollbar-color:#bfb8bc transparent;caret-color:var(--maroon);accent-color:var(--maroon)}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 Figtree,"Figtree Fallback",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{font-family:Marcellus,"Marcellus Fallback",Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.25rem,5.6vw,4rem)}
+h2{font-size:clamp(1.875rem,4vw,2.875rem)}
+h3{font-size:1.5rem}
+p{margin:0;text-wrap:pretty}
+::selection{background:rgba(139,26,58,.16);color:var(--ink)}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.sec{padding-block:clamp(56px,8vw,112px)}
+.soft{background:var(--soft)}
+.lead{font-size:1.125rem;color:var(--muted);max-width:58ch;margin-top:16px}
+button,.btn{font:600 .9375rem/1 Figtree,"Figtree Fallback",sans-serif;touch-action:manipulation;-webkit-user-select:none;user-select:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;border:1px solid transparent;transition:transform 160ms var(--ease-out),background-color 160ms ease,border-color 160ms ease;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--maroon);color:var(--paper)}
+.btn-s{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.btn-g{background:transparent;color:var(--paper);border-color:rgba(255,255,255,.7)}
+@media(hover:hover){.btn-p:hover{background:var(--maroon-d)}.btn-s:hover{border-color:var(--ink)}.btn-g:hover{background:rgba(255,255,255,.12)}}
+:focus-visible{outline:2px solid var(--maroon);outline-offset:3px}
+.hero :focus-visible,.statement :focus-visible,.foot :focus-visible,dialog :focus-visible{outline-color:var(--paper)}
+.skip{position:absolute;left:16px;top:-60px;z-index:50;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+.skip:focus{top:calc(10px + env(safe-area-inset-top,0px))}
+.link{display:inline-flex;align-items:center;gap:6px;color:var(--maroon);font-weight:600;font-size:.9375rem;text-decoration:none;min-height:44px;touch-action:manipulation}
+.link svg{width:18px;height:18px;transition:transform 160ms var(--ease-out)}
+@media(hover:hover){.link:hover svg{transform:translateX(3px)}}
+svg.i{width:22px;height:22px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color 200ms ease;padding-top:env(safe-area-inset-top,0px)}
+header.scrolled{border-color:var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:var(--head)}
+.logo{display:block;flex-shrink:0}
+.logo img{width:118px;height:52px;object-fit:contain}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-size:.9375rem;font-weight:500;color:var(--muted);padding:10px 0;transition:color 150ms ease}
+.nav a[aria-current=true]{color:var(--maroon)}
+@media(hover:hover){.nav a:hover{color:var(--ink)}}
+.bar .btn{min-height:44px;padding:0 18px}
+.menu-btn{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--paper);align-items:center;justify-content:center;color:var(--ink)}
+.menu-btn:active{transform:scale(.95)}
+.sheet{position:fixed;inset:0;z-index:40;visibility:hidden;transition:visibility 0s 320ms}
+.sheet.open{visibility:visible;transition:none}
+.sheet .scrim{position:absolute;inset:0;background:rgba(20,10,14,.45);opacity:0;transition:opacity 280ms ease}
+.sheet.open .scrim{opacity:1}
+.sheet .panel{position:absolute;top:0;right:0;bottom:0;width:min(86vw,360px);background:var(--paper);padding:calc(20px + env(safe-area-inset-top,0px)) 24px calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:6px;transform:translateX(100%);transition:transform 320ms var(--ease-drawer);overscroll-behavior:contain;overflow-y:auto}
+.sheet.open .panel{transform:none}
+.sheet .panel a:not(.btn){text-decoration:none;font:400 1.625rem/1.2 Marcellus,"Marcellus Fallback",serif;padding:12px 0;border-bottom:1px solid var(--line)}
+.sheet .close{align-self:flex-end;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+.sheet .btn{margin-top:auto}
+
+/* hero */
+.hero{position:relative;overflow:clip;color:var(--paper);min-height:min(86svh,820px);display:flex;align-items:flex-end;background:var(--hero-bg)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,10,16,.78) 0%,rgba(18,10,16,.45) 45%,rgba(18,10,16,0) 75%),linear-gradient(0deg,rgba(18,10,16,.7) 0%,rgba(18,10,16,0) 45%);z-index:1}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:56px 40px}
+.hero h1{max-width:13ch}
+.hero .sub{font-size:1.1875rem;max-width:44ch;margin-top:18px;color:rgba(255,255,255,.88)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:40px 0 0;border-top:1px solid rgba(255,255,255,.3)}
+.facts div{padding:18px 16px 0 0}
+.facts dt{font-size:.84375rem;color:var(--on-dark)}
+.facts dd{margin:2px 0 0;font-weight:600;font-size:1.0625rem}
+
+/* vistara */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
+.split figure{margin:0;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:var(--soft)}
+.split figure img{width:100%;height:100%;object-fit:cover}
+.glance{margin:28px 0 0;border-top:1px solid var(--line)}
+.glance>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.glance dt{color:var(--muted);font-size:.9375rem}
+.glance dd{margin:0;font-weight:500}
+.amen{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:56px 0 0}
+.amen li{background:var(--paper);padding:22px 20px;display:grid;gap:8px;align-content:start}
+.amen .hl{grid-column:span 2;background:var(--maroon);color:var(--paper)}
+.amen .hl svg{color:var(--paper)}
+.amen .hl span{color:rgba(255,255,255,.85)}
+.amen .hl b{font:400 1.5rem/1.15 Marcellus,"Marcellus Fallback",serif}
+.amen svg{color:var(--maroon);width:28px;height:28px}
+.amen b{font-weight:600;font-size:1rem}
+.amen span{font-size:.875rem;color:var(--muted);line-height:1.5}
+
+/* projects */
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 32px;flex-wrap:wrap}
+.head-row .lead{max-width:40ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--soft);position:relative}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform 500ms var(--ease-out)}
+@media(hover:hover){.card:hover figure img{transform:scale(1.03)}}
+.card .body{flex:1;align-content:start;padding:22px 24px 24px;display:grid;gap:10px}
+.card.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.card.feat figure{aspect-ratio:auto;min-height:340px}
+.card.feat .body{padding:clamp(24px,3vw,40px);align-content:center}
+.card.feat h3{font-size:2rem}
+.card .link,.card .links{margin-top:auto}
+.card p{color:var(--muted);font-size:.96875rem}
+.links{display:flex;flex-wrap:wrap;gap:0 24px}
+.status{position:absolute;top:14px;left:14px;font-size:.8125rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--paper);color:var(--ink)}
+.status.new{background:var(--maroon);color:var(--paper)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.875rem;color:var(--muted)}
+.meta span{display:inline-flex;align-items:center;gap:6px}
+.meta svg{width:16px;height:16px}
+
+/* gallery */
+#interiors{padding-inline:0}
+.car{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,620px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;margin-top:40px;padding-block:4px 8px;scrollbar-width:thin;padding-left:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));padding-right:var(--gut);scroll-padding-left:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)))}
+.car button{all:unset;cursor:zoom-in;scroll-snap-align:start;display:block;border-radius:12px;overflow:hidden;background:var(--soft);position:relative;touch-action:manipulation}
+.car button:focus-visible{outline:2px solid var(--maroon);outline-offset:-3px}
+.car figure{margin:0}
+.car img{width:100%;aspect-ratio:2/1;object-fit:cover}
+.car figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);font-size:.84375rem;font-weight:500;padding:6px 12px;border-radius:999px}
+.car-n{display:none;margin-top:12px;font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--paper);display:flex;align-items:center;justify-content:center;color:var(--ink);transition:transform 160ms var(--ease-out),border-color 150ms ease}
+.arrows button:active{transform:scale(.94)}
+.arrows button:disabled{opacity:.35;cursor:default}
+@media(hover:hover){.arrows button:not(:disabled):hover{border-color:var(--ink)}}
+dialog{border:0;padding:64px 0 0;background:transparent;max-width:min(1200px,94vw);width:100%;color:var(--paper);overflow:visible}
+dialog::backdrop{background:rgba(12,8,10,.9)}
+dialog[open]{animation:zoom 220ms var(--ease-out)}
+dialog.closing{animation:out 150ms ease-in forwards}
+@keyframes zoom{from{opacity:0;transform:scale(.96)}}
+@keyframes out{to{opacity:0;transform:scale(.98)}}
+html.locked{overflow:hidden}
+dialog img{transition:opacity 150ms ease;width:100%;border-radius:10px;max-height:74svh;object-fit:contain;background:#000;touch-action:pan-y}
+dialog button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.3);color:var(--paper);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform 160ms var(--ease-out)}
+dialog button:active{transform:scale(.94)}
+#lb-close{position:absolute;top:0;right:0}
+.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.lb-bar p{font-size:.9375rem;text-align:center;flex:1}
+.lb-bar small{display:block;color:rgba(255,255,255,.65);font-size:.84375rem;margin-top:2px}
+
+/* statement: the page's one authored moment */
+.statement{background:var(--night);color:var(--paper);padding-block:clamp(96px,14vw,180px)}
+.st-text{font:400 clamp(1.875rem,4.6vw,3.75rem)/1.2 Marcellus,"Marcellus Fallback",serif;letter-spacing:-.005em;max-width:24ch;text-wrap:balance}
+.st-text em{font-style:normal;color:var(--accent-soft)}
+
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.pillars{display:grid;border-top:1px solid var(--line)}
+.pillars>div{padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px}
+.pillars b{font-weight:600}
+.pillars p{color:var(--muted);font-size:.96875rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px 20px}
+.chips span{position:relative;padding-left:13px;font-size:.96875rem;white-space:nowrap}
+.chips span::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--maroon)}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+blockquote{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:32px 32px 28px;position:relative;display:flex;flex-direction:column}
+blockquote::before{content:"\201C";font:400 5.5rem/1 Marcellus,"Marcellus Fallback",serif;color:var(--maroon);display:block;height:44px;margin-bottom:6px}
+blockquote p{font:400 clamp(1.3125rem,2.2vw,1.625rem)/1.4 Marcellus,"Marcellus Fallback",serif}
+blockquote cite{margin-top:auto;padding-top:20px;font-style:normal;font-size:.9375rem;color:var(--muted);display:flex;align-items:center;gap:12px}
+blockquote cite b{color:var(--ink);font-weight:600}
+.ini{width:40px;height:40px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:600;color:var(--maroon);flex-shrink:0}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.dl{display:grid;gap:22px;margin-top:32px}
+.dl>div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px}
+.dl svg{color:var(--maroon);margin-top:2px}
+.dl b{display:block;font-weight:600;font-size:.875rem;color:var(--muted);margin-bottom:2px}
+.dl a:not(.link){text-decoration:none;font-weight:500}
+@media(hover:hover){.dl a:not(.link):hover{color:var(--maroon)}}
+address{font-style:normal}
+form{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fld{display:grid;gap:6px}
+label{font-size:.875rem;font-weight:600}
+input,select,textarea{font:400 1rem/1.4 Figtree,"Figtree Fallback",sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--line-strong);border-radius:10px;padding:12px 14px;width:100%;transition:border-color 150ms ease,box-shadow 150ms ease}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--maroon);box-shadow:0 0 0 3px rgba(139,26,58,.15)}
+textarea{min-height:110px;resize:vertical}
+.err{color:var(--danger);font-size:.84375rem;font-weight:500}
+[aria-invalid=true]{border-color:var(--danger)}
+.note{font-size:.84375rem;color:var(--muted)}
+.fields{display:grid;gap:16px}
+.modes{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.modes legend{font-size:.875rem;font-weight:600;margin-bottom:6px;padding:0}
+.modes label{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px;border:1px solid var(--line-strong);border-radius:10px;line-height:1.25;cursor:pointer;touch-action:manipulation;transition:border-color 150ms ease,background-color 150ms ease,color 150ms ease}
+.modes input{position:absolute;opacity:0;pointer-events:none}
+.modes label:has(input:checked){border-color:var(--maroon);background:rgba(139,26,58,.06);color:var(--maroon)}
+.modes label:has(input:focus-visible){outline:2px solid var(--maroon);outline-offset:2px}
+.sum{font:.875rem/1.5 Figtree,"Figtree Fallback",sans-serif;white-space:pre-wrap;text-align:left;background:var(--soft);border-radius:10px;padding:14px 16px;margin:4px 0 0;width:100%}
+.done{display:none;text-align:center;padding:24px 8px}
+.done .cta{margin-top:8px;justify-content:center}
+#d-ico{width:40px;height:40px;color:var(--maroon)}
+form.sent .fields{display:none}
+form.sent .done{display:grid;gap:10px;justify-items:center}
+
+/* footer */
+.foot{background:var(--ink);color:var(--on-dark);font-size:.90625rem;padding-block:48px calc(40px + env(safe-area-inset-bottom,0px))}
+.foot .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+.foot img{width:140px;height:61px;object-fit:contain;margin-bottom:14px}
+.foot p{max-width:40ch}
+.foot address{margin-top:14px;max-width:36ch}
+.foot a{text-decoration:none;display:block;padding:4px 0}
+@media(hover:hover){.foot a:hover{color:var(--paper)}}
+.foot b{color:var(--paper);display:block;margin-bottom:8px;font-weight:600}
+.foot .legal{border-top:1px solid var(--on-dark-line);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* mobile action bar */
+.dock{display:none}
+
+/* ---------- motion: only when the visitor allows it; content is visible without it ---------- */
+.motion .hero img{animation:settle 1.4s var(--ease-arrive) both}
+.motion .hero h1,.motion .hero .sub,.motion .hero .cta,.motion .hero .facts{animation:lift 700ms var(--ease-arrive) both}
+.motion .hero .sub{animation-delay:70ms}
+.motion .hero .cta{animation-delay:140ms}
+.motion .hero .facts{animation-delay:210ms}
+@keyframes settle{from{transform:scale(1.06)}}
+@keyframes lift{from{transform:translateY(14px)}}
+.motion .open{clip-path:inset(calc((1 - var(--p,1))*8%) calc((1 - var(--p,1))*8%) round 14px)}
+.motion .open img{transform:scale(calc(1.12 - var(--p,1)*.12))}
+.motion .statement.pin{height:170vh;padding:0}
+.motion .statement.pin .st-sticky{position:sticky;top:var(--head);height:calc(100svh - var(--head));display:flex;align-items:center}
+.motion .statement.pin .w{opacity:var(--o,.45)}
+
+@media(max-width:960px){
+  .nav,.bar>.btn{display:none}.menu-btn{display:inline-flex}
+  .split,.story,.contact{grid-template-columns:minmax(0,1fr)}
+  .amen,.facts,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card.feat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .grid .card:last-child:not(.feat){grid-column:1/-1}
+}
+@media(max-width:700px){
+  :root{--head:64px}
+  html{scroll-padding-bottom:88px}
+  .logo img{width:100px;height:44px}
+  .hero{min-height:calc(100svh - var(--head) - 72px)}
+  .hero .wrap{padding-block:40px 28px}
+  .hero::before{background:linear-gradient(0deg,rgba(18,10,16,.92) 0%,rgba(18,10,16,.74) 45%,rgba(18,10,16,.52) 75%,rgba(18,10,16,.32) 100%)}
+  .hero img{object-position:50% 40%}
+  .hero .sub{font-size:1.0625rem}
+  .facts{margin-top:32px}
+  .grid,.quotes,.row{grid-template-columns:minmax(0,1fr)}
+  .card.feat{grid-template-columns:minmax(0,1fr)}
+  .card.feat figure{min-height:0;aspect-ratio:16/9}
+  .card.feat h3{font-size:1.625rem}
+  .amen .hl{grid-column:1/-1}
+  .lb-bar p{font-size:.875rem}
+  .glance>div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .car{grid-auto-columns:82%}
+  .arrows{display:none}
+  .car-n{display:block}
+  .pillars>div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .foot .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .foot .cols>div:first-child{grid-column:1/-1}
+  .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:15;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));transition:transform 200ms var(--ease-out)}
+  .dock.hide{transform:translateY(110%)}
+  .dock .btn{min-height:48px;padding:0 12px}
+  .foot{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+  .motion .statement.pin{height:150vh}
+}
+@media(max-width:400px){.foot .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-height:500px){
+  header{position:static}
+  html{scroll-padding-top:12px;scroll-padding-bottom:12px}
+  .dock{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  /* gentler, not gone: state changes keep a short cross-fade, spatial movement is removed */
+  .sheet .panel{transition:opacity 150ms ease;transform:none;opacity:0}
+  .sheet.open .panel{opacity:1}
+  .dock{transition:opacity 150ms ease}
+  .dock.hide{transform:none;opacity:0}
+  dialog[open]{animation:fade 150ms ease}
+  dialog.closing{animation:fadeout 120ms ease forwards}
+  @keyframes fade{from{opacity:0}}
+  @keyframes fadeout{to{opacity:0}}
+  .btn:active,.arrows button:active,dialog button:active,.menu-btn:active{transform:none}
+  .card figure img,.link svg{transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 006 6l1.5-2 4 1.5v3a2 2 0 01-2 2A16 16 0 014.5 5.5a2 2 0 012-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-pool" viewBox="0 0 24 24"><path d="M3 17c2 0 2-1.5 4.5-1.5S9.5 17 12 17s2-1.5 4.5-1.5S18.5 17 21 17M3 20.5c2 0 2-1.5 4.5-1.5S9.5 20.5 12 20.5s2-1.5 4.5-1.5 2 1.5 4.5 1.5M8 14V5.5a2 2 0 014 0M16 14V5.5a2 2 0 00-4 0M8 9h8"/></symbol>
+  <symbol id="i-gym" viewBox="0 0 24 24"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 20h16M7 20V9l5-5 5 5v11M10 20v-4h4v4"/></symbol>
+  <symbol id="i-lobby" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="1"/><path d="M12 3.5v17M10 12h.01M14 12h.01"/></symbol>
+  <symbol id="i-party" viewBox="0 0 24 24"><path d="M4 20l5-13 8 8z"/><path d="M14 4.5l1 1M19 9l1-1M17 3v2M20.5 6.5h-2"/></symbol>
+  <symbol id="i-gas" viewBox="0 0 24 24"><path d="M12 3c3 3.5 5 6.2 5 9.5a5 5 0 01-10 0C7 9.2 9 6.5 12 3z"/><path d="M12 17a2 2 0 002-2c0-1.4-2-3.5-2-3.5S10 13.6 10 15a2 2 0 002 2z"/></symbol>
+  <symbol id="i-power" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></symbol>
+  <symbol id="i-hall" viewBox="0 0 24 24"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19c0-3 2-5 4.5-5s4.5 2 4.5 5M11.5 19c0-3 2-5 4.5-5s4.5 2 4.5 5"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.7-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.8-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="JJ Builders and Developers, home"><img src="img/logo.png" alt="JJ Builders &amp; Developers" width="118" height="52"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#vistara">JJ Vistara</a><a href="#projects">Projects</a><a href="#interiors">Interiors</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-p" href="tel:+918943244444"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>89432 44444</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="scrim" data-close></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="close" type="button" aria-label="Close menu" data-close><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+    <a href="#vistara" data-close>JJ Vistara</a><a href="#projects" data-close>Projects</a><a href="#interiors" data-close>Interiors</a><a href="#story" data-close>Our story</a><a href="#contact" data-close>Contact</a>
+    <a class="btn btn-p" href="tel:+918943244444"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call 89432 44444</a>
+  </div>
+</div>
+
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media"><img src="img/vistara-dusk.jpg" srcset="img/vistara-dusk-800.webp 800w, img/vistara-dusk.webp 1600w" sizes="100vw" alt="JJ Vistara apartment tower at dusk" width="1600" height="900" fetchpriority="high"></div>
+  <div class="wrap">
+    <h1 id="hero-title">JJ Vistara, a new launch near KIMS Hospital</h1>
+    <p class="sub">84 ultra-luxury 2 &amp; 3 BHK apartments with a rooftop pool and solar power, on Venpalavattom – Kumarapuram – Poonthi Road, Trivandrum.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="#form" data-mode="visit" data-interest="JJ Vistara">Book a site visit</a>
+      <a class="btn btn-g" href="#vistara">Explore JJ Vistara</a>
+    </div>
+    <dl class="facts">
+      <div><dt>Apartments</dt><dd>84</dd></div>
+      <div><dt>Homes</dt><dd>2 &amp; 3 BHK</dd></div>
+      <div><dt>On the roof</dt><dd>Swimming pool &amp; party area</dd></div>
+      <div><dt>Power</dt><dd>Solar + 24-hour backup</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="vistara" aria-labelledby="v-title">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2 id="v-title">Ultra-luxury living near KIMS Hospital</h2>
+        <p class="lead">A premium residential project that brings modern comfort, superior construction and everyday convenience to the heart of Trivandrum.</p>
+        <dl class="glance">
+          <div><dt>Homes</dt><dd>84 apartments, 2 &amp; 3 BHK</dd></div>
+          <div><dt>Location</dt><dd>Venpalavattom – Kumarapuram – Poonthi Road, near KIMS Hospital</dd></div>
+          <div><dt>Also in the building</dt><dd>7,000 sq.ft. of commercial space</dd></div>
+          <div><dt>Prices &amp; floor plans</dt><dd>On request</dd></div>
+        </dl>
+        <div class="cta"><a class="btn btn-p" href="#form" data-interest="JJ Vistara" data-mode="call" data-title="Get Vistara floor plans &amp; prices">Get floor plans &amp; prices</a><a class="btn btn-s" href="https://www.google.com/maps/search/?api=1&amp;query=KIMS+Hospital+Kumarapuram+Thiruvananthapuram" target="_blank" rel="noopener">Area on Google Maps</a></div>
+      </div>
+      <figure data-scrub="enter" class="open"><img src="img/vistara-day.jpg" srcset="img/vistara-day-800.webp 800w, img/vistara-day.webp 1400w" sizes="(max-width:960px) 92vw, 640px" alt="JJ Vistara tower in daylight" width="1400" height="788" loading="lazy"></figure>
+    </div>
+    <ul class="amen" aria-label="Amenities">
+      <li class="hl"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pool"/></svg><b>Rooftop swimming pool</b><span>With change rooms and toilets, beside the rooftop party area</span></li>
+      <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-gym"/></svg><b>Air-conditioned gym</b><span>Fully equipped, for everyone</span></li>
+      <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-play"/></svg><b>Play area</b><span>Children's play area at ground level</span></li>
+      <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-hall"/></svg><b>Multi-purpose hall</b><span>Air-conditioned, for the association and events</span></li>
+      <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-gas"/></svg><b>Piped gas</b><span>Piped LPG supply with leak detectors</span></li>
+      <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-power"/></svg><b>Power backup</b><span>24-hour generator, plus solar power</span></li>
+      <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><b>Security &amp; lobby</b><span>Multi-level security and a designer lobby</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec soft" id="projects" aria-labelledby="p-title">
+  <div class="wrap">
+    <div class="head-row">
+      <div><h2 id="p-title">Landmarks across Thiruvananthapuram</h2></div>
+      <p class="lead">One new launch, three completed landmarks in the city.</p>
+    </div>
+    <div class="grid">
+      <article class="card feat">
+        <figure><img src="img/vistara-living.jpg" srcset="img/vistara-living-800.webp 800w, img/vistara-living.webp 1100w" sizes="(max-width:700px) 92vw, 680px" alt="JJ Vistara living room" width="1100" height="550" loading="lazy"><span class="status new">New launch</span></figure>
+        <div class="body"><h3>JJ Vistara</h3>
+          <div class="meta"><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Near KIMS Hospital, Kumarapuram</span><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-home"/></svg>2 &amp; 3 BHK apartments</span></div>
+          <p>84 ultra-luxury apartments with a rooftop pool, gym, solar power and 7,000 sq.ft. of commercial space.</p>
+          <a class="link" href="#form" data-interest="JJ Vistara" data-mode="call">Enquire about Vistara<svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></a></div>
+      </article>
+      <article class="card" id="p-palacia">
+        <figure><img src="img/palacia.jpg" srcset="img/palacia-800.webp 800w, img/palacia.webp 1200w" sizes="(max-width:700px) 92vw, 400px" alt="JJ Palacia apartment building" width="1200" height="622" loading="lazy"><span class="status">Completed</span></figure>
+        <div class="body"><h3>JJ Palacia</h3>
+          <div class="meta"><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Poojappura</span><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-home"/></svg>2 &amp; 3 BHK apartments</span></div>
+          <p>Expansive spaces and modern amenities in culturally rich Poojappura, in the heart of the city.</p>
+          <div class="links"><a class="link" href="#form" data-interest="JJ Palacia" data-mode="call">Enquire<svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></a><a class="link" href="#interiors" data-photo="6">See interiors<svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></a></div></div>
+      </article>
+      <article class="card" id="p-amaravathi">
+        <figure><img src="img/amaravathi.jpg" srcset="img/amaravathi-800.webp 800w, img/amaravathi.webp 1200w" sizes="(max-width:700px) 92vw, 400px" alt="JJ Amaravathi building" width="1200" height="622" loading="lazy"><span class="status">Completed</span></figure>
+        <div class="body"><h3>JJ Amaravathi</h3>
+          <div class="meta"><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Venpalavattom</span><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-home"/></svg>Commercial &amp; service apartments</span></div>
+          <p>Artistic in design and practical in function: a commercial and service apartment landmark.</p>
+          <div class="links"><a class="link" href="#form" data-interest="JJ Amaravathi" data-mode="call">Enquire<svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></a></div></div>
+      </article>
+      <article class="card" id="p-vista">
+        <figure><img src="img/vista.jpg" srcset="img/vista-800.webp 800w, img/vista.webp 1200w" sizes="(max-width:700px) 92vw, 400px" alt="JJ Vista tower among trees" width="1200" height="622" loading="lazy"><span class="status">Completed</span></figure>
+        <div class="body"><h3>JJ Vista</h3>
+          <div class="meta"><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>Kanjirampara</span><span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-home"/></svg>Luxury sky villas</span></div>
+          <p>Amid the greenery of Kanjirampara: the space of a villa with the ease of an apartment.</p>
+          <div class="links"><a class="link" href="#form" data-interest="JJ Vista" data-mode="call">Enquire<svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></a><a class="link" href="#interiors" data-photo="9">See interiors<svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="interiors" aria-labelledby="g-title">
+  <div class="wrap head-row">
+    <div><h2 id="g-title">Spaces made for everyday life</h2><p class="lead">Sleek interiors, tailored in style and function. Tap any photo to see it larger.</p></div>
+    <div class="arrows"><button type="button" id="prev" aria-label="Previous photos"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-left"/></svg></button><button type="button" id="next" aria-label="Next photos"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></button></div>
+  </div>
+  <div class="car" id="car" tabindex="-1"></div>
+  <p class="wrap car-n" id="car-n" aria-hidden="true">1 / 10</p>
+</section>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <button type="button" id="lb-close" aria-label="Close photo viewer"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+  <img id="lb-img" src="data:," alt="" width="1100" height="550">
+  <div class="lb-bar">
+    <button type="button" id="lb-prev" aria-label="Previous photo"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-left"/></svg></button>
+    <p aria-live="polite"><span id="lb-cap"></span><small id="lb-n"></small></p>
+    <button type="button" id="lb-next" aria-label="Next photo"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></button>
+  </div>
+</dialog>
+
+<section class="statement" id="promise" aria-label="Our promise">
+  <div class="st-sticky"><div class="wrap"><p class="st-text"><em>Quality at its best.</em> A quality life is lived only in a quality environment. For eighteen years, that has been the one rule behind every home we build in Thiruvananthapuram.</p></div></div>
+</section>
+
+<section class="sec soft" id="story" aria-labelledby="s-title">
+  <div class="wrap">
+    <div class="story">
+      <div>
+        <h2 id="s-title">Live the modern dream</h2>
+        <p class="lead">From the first idea to handover, we follow the right ethical path every day and tailor our work to what each customer needs. We build with top-quality raw materials and a skilled workforce, in neighbourhoods close to work, schools and everything you need.</p>
+      </div>
+      <div class="pillars">
+        <div><b>Vision</b><p>To revamp the real estate industry by merging innovation and functionality, and keep moving forward.</p></div>
+        <div><b>Values</b><div class="chips"><span>Loyalty</span><span>Integrity</span><span>Professionalism</span><span>Reliability</span><span>Innovation</span></div></div>
+        <div><b>Promise</b><div class="chips"><span>Quality construction</span><span>On-time delivery</span><span>Sustainability</span><span>Quality assurance</span><span>Responsible management</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" aria-labelledby="r-title">
+  <div class="wrap">
+    <h2 id="r-title">What our homeowners say</h2>
+    <div class="quotes">
+      <blockquote><p>Excellent construction work. JJ exceeded my expectations, I could not be happier with my apartment.</p><cite><span class="ini" aria-hidden="true">S</span><span><b>Shruti</b><br>JJ homeowner</span></cite></blockquote>
+      <blockquote><p>Owning a JJ Palacia apartment is a dream come true!</p><cite><span class="ini" aria-hidden="true">A</span><span><b>Ashwin</b><br>JJ Palacia homeowner</span></cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sec soft" id="contact" aria-labelledby="c-title">
+  <div class="wrap contact">
+    <div>
+      <h2 id="c-title">Your search for a dream home ends here</h2>
+      <p class="lead">Call, write or visit our office. We would love to hear from you.</p>
+      <div class="dl">
+        <div><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><div><b>Phone</b><a href="tel:+918943244444">+91 89432 44444</a><br><a href="tel:+919446306644">+91 94463 06644</a></div></div>
+        <div><svg class="i" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><div><b>Email</b><a href="mailto:jayjaybuilders@gmail.com">jayjaybuilders<wbr>@gmail.com</a></div></div>
+        <div><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><div><b>Office</b><address>Shree, T.C. 36/1899(6), Sangamam Nagar, Eanchakkal, Vallakadavu P.O., Thiruvananthapuram, Kerala 695008</address><a href="https://www.google.com/maps/search/?api=1&amp;query=Sangamam+Nagar+Eanchakkal+Vallakadavu+Thiruvananthapuram+695008" target="_blank" rel="noopener" class="link">Open in Google Maps<svg class="i" aria-hidden="true" focusable="false"><use href="#i-right"/></svg></a></div></div>
+      </div>
+    </div>
+    <!-- FORM_ENDPOINT: set data-endpoint to a form service URL (e.g. Formspree) to deliver enquiries directly. Without it, the form falls back to opening an email to jayjaybuilders@gmail.com. -->
+    <form id="form" novalidate data-endpoint="">
+      <div class="fields">
+        <div><h3 id="f-title">Book a site visit</h3><p class="note" id="f-sub">Living abroad? Choose a video walkthrough or a call back at a time that suits you.</p></div>
+        <fieldset class="modes"><legend id="f-leg">How would you like to see JJ Vistara?</legend>
+          <label><input type="radio" name="mode" value="visit" checked><span id="m-visit">Visit the site</span></label>
+          <label><input type="radio" name="mode" value="video">Video walkthrough</label>
+          <label><input type="radio" name="mode" value="call">Call me back</label>
+        </fieldset>
+        <div class="row">
+          <div class="fld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name" aria-live="polite"></span></div>
+          <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone" placeholder="+91 or overseas number"><span class="err" id="e-phone" aria-live="polite"></span></div>
+        </div>
+        <div class="row">
+          <div class="fld"><label for="f-int">Interested in</label><select id="f-int" name="interest"><option>JJ Vistara</option><option>JJ Palacia</option><option>JJ Amaravathi</option><option>JJ Vista</option><option>General enquiry</option></select></div>
+          <div class="fld" id="fld-date"><label for="f-date">Preferred date (optional)</label><input id="f-date" name="date" type="date"></div>
+          <div class="fld" id="fld-time"><label for="f-time" id="f-time-l">Preferred time of visit</label><select id="f-time" name="time"><option>Any time</option><option>Morning (9 am – 12 pm IST)</option><option>Afternoon (12 – 4 pm IST)</option><option>Evening (4 – 8 pm IST)</option><option>Late evening (8 – 10 pm IST)</option></select></div>
+        </div>
+        <div class="fld"><label for="f-msg">Message (optional)</label><textarea id="f-msg" name="message" placeholder="Flat size, budget, questions…"></textarea></div>
+        <button class="btn btn-p" type="submit" id="f-btn">Request site visit</button>
+        <p class="note" id="f-note">Prefer to talk? Call <a href="tel:+918943244444">89432 44444</a>.</p>
+      </div>
+      <div class="done" role="status"><svg id="d-ico" class="i" aria-hidden="true" focusable="false"><use id="d-ico-use" href="#i-check"/></svg><h3 tabindex="-1" id="d-title">Request sent</h3><p class="note" id="d-msg"></p><pre class="sum" id="d-sum" hidden></pre><button class="btn btn-s" type="button" id="d-copy" hidden>Copy details</button><div class="cta"><a class="btn btn-p" href="tel:+918943244444"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call now</a><button class="btn btn-s" type="button" id="again">New request</button></div></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><img src="img/logo-light.png" alt="JJ Builders &amp; Developers" width="140" height="61" loading="lazy"><p>Building quality homes in Thiruvananthapuram for 18 years. Our philosophy: live the modern dream.</p><address>Shree, T.C. 36/1899(6), Sangamam Nagar, Eanchakkal, Vallakadavu P.O., Thiruvananthapuram 695008</address></div>
+      <div><b>Projects</b><a href="#vistara">JJ Vistara</a><a href="#p-palacia">JJ Palacia</a><a href="#p-amaravathi">JJ Amaravathi</a><a href="#p-vista">JJ Vista</a></div>
+      <div><b>Reach us</b><a href="tel:+918943244444">89432 44444</a><a href="tel:+919446306644">94463 06644</a><a href="mailto:jayjaybuilders@gmail.com">jayjaybuilders<wbr>@gmail.com</a><a href="#contact">Book a site visit</a></div>
+    </div>
+    <div class="legal"><span>© <span id="yr">2026</span> JJ Builders and Developers</span><span>Thiruvananthapuram, Kerala</span></div>
+  </div>
+</footer>
+
+<div class="dock"><a class="btn btn-s" href="tel:+918943244444"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>Call</a><a class="btn btn-p" href="#form" data-mode="visit">Book a visit</a></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- motion ---------- */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+if(!reduce.matches){
+  document.documentElement.classList.add('motion');
+  const clamp=v=>Math.min(1,Math.max(0,v));
+  const stSec=$('#promise'),st=$('.st-text'),words=[],open=$('.open');
+  const wrapWords=node=>{[...node.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(t)}else{const sp=document.createElement('span');sp.className='w';sp.textContent=t;words.push(sp);f.append(sp)}});n.replaceWith(f)}else wrapWords(n)})};
+  wrapWords(st);
+  /* pin the statement only when the whole sentence fits below the header */
+  const fit=()=>{stSec.classList.remove('pin');const head=$('header').offsetHeight;stSec.classList.toggle('pin',innerHeight>520&&st.offsetHeight<innerHeight-head-64)};
+  let ticking=false,lastLit=-1;
+  const frame=()=>{ticking=false;const vh=innerHeight;
+    const ro=open.getBoundingClientRect(),rs=stSec.getBoundingClientRect();   /* read everything first */
+    open.style.setProperty('--p',clamp((vh-ro.top)/(vh*.85)).toFixed(4));
+    if(!stSec.classList.contains('pin')||rs.bottom<0||rs.top>vh)return;
+    const head=$('header').offsetHeight,span=rs.height-(vh-head);
+    const lit=Math.round(clamp((head-rs.top)/span)*words.length*1.8*100)/100;   /* fully lit a little past half way */
+    if(lit===lastLit)return;lastLit=lit;
+    words.forEach((w,i)=>w.style.setProperty('--o',Math.max(.45,Math.min(1,lit-i+.5)).toFixed(3)));
+  };
+  const onScroll=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
+  addEventListener('scroll',onScroll,{passive:true});
+  addEventListener('resize',()=>{fit();lastLit=-1;onScroll()});
+  fit();frame();
+}
+
+/* header border on scroll */
+const hd=$('header');const onS=()=>hd.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',onS,{passive:true});onS();
+
+/* mobile menu */
+const sheet=$('#sheet'),mb=$('.menu-btn');let lastFocus;
+const outside=['header','main','footer','.dock','.skip'].map(s=>$(s));
+function menu(open,restore=true){sheet.classList.toggle('open',open);sheet.setAttribute('aria-hidden',!open);mb.setAttribute('aria-expanded',open);document.documentElement.classList.toggle('locked',open);outside.forEach(el=>el&&(el.inert=open));if(open){lastFocus=document.activeElement;sheet.querySelector('.close').focus()}else if(restore&&lastFocus)lastFocus.focus()}
+const land=t=>{const h=t.querySelector('h2,h3')||t;if(!h.hasAttribute('tabindex'))h.setAttribute('tabindex','-1');h.focus({preventScroll:true})};
+mb.addEventListener('click',()=>menu(true));
+sheet.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();menu(false,false);const t=$(a.getAttribute('href'));t.scrollIntoView({behavior:reduce.matches?'auto':'smooth'});history.replaceState(null,'',a.getAttribute('href'));land(t);return}if(e.target.closest('[data-close]'))menu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('open'))menu(false)});
+
+/* current section in nav */
+const navLinks=$$('.nav a');
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)navLinks.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+navLinks.forEach(a=>{const t=$(a.getAttribute('href'));if(t)io.observe(t)});
+
+/* form modes + prefill from any CTA */
+const MODES={visit:['Book a site visit','Request site visit'],video:['Book a video walkthrough','Request video walkthrough'],call:['Request a call back','Request call back']};
+const COMPLETED=['JJ Palacia','JJ Amaravathi','JJ Vista'];
+function syncProject(){const it=$('#f-int').value;$('#f-leg').textContent=`How would you like to see ${it==='General enquiry'?'our homes':it}?`;$('#m-visit').textContent=COMPLETED.includes(it)?'Visit and see a home':'Visit the site'}
+function setMode(m,title){
+  const r=document.querySelector(`input[name=mode][value=${m}]`);if(r)r.checked=true;
+  $('#f-title').textContent=title||MODES[m][0];$('#f-btn').textContent=MODES[m][1];
+  $('#fld-date').hidden=m!=='visit';$('#f-time-l').textContent=m==='visit'?'Preferred time of visit':'Best time to reach you';
+}
+$$('input[name=mode]').forEach(i=>i.addEventListener('change',()=>setMode(i.value)));
+$('#f-int').addEventListener('change',syncProject);
+$$('[data-interest],[data-mode]').forEach(a=>a.addEventListener('click',()=>{
+  if(a.dataset.interest){$('#f-int').value=a.dataset.interest;syncProject()}
+  if(a.dataset.mode){const it=a.dataset.interest;setMode(a.dataset.mode,a.dataset.title||(a.dataset.mode==='call'&&it?`Enquire about ${it}`:''))}
+  if(matchMedia('(pointer:fine)').matches)setTimeout(()=>$('#f-name').focus({preventScroll:true}),0);
+}));
+
+/* hide the mobile dock while the form is on screen */
+const dock=$('.dock');
+new IntersectionObserver(([en])=>{dock.classList.toggle('hide',en.isIntersecting);dock.inert=en.isIntersecting},{threshold:.15}).observe($('#contact'));
+
+/* gallery */
+const P=[['vistara-living','JJ Vistara · Living room'],['vistara-lounge','JJ Vistara · Lounge'],['vistara-dining','JJ Vistara · Dining'],['vistara-bedroom','JJ Vistara · Bedroom'],['vistara-kitchen','JJ Vistara · Kitchen'],['vistara-kitchen-2','JJ Vistara · Kitchen storage'],['palacia-living','JJ Palacia · Living room'],['palacia-bedroom','JJ Palacia · Bedroom'],['palacia-bath','JJ Palacia · Bathroom'],['vista-kitchen','JJ Vista · Kitchen']];
+const car=$('#car');
+car.innerHTML=P.map((p,i)=>`<button type="button" data-i="${i}" aria-label="View larger: ${p[1]}"><figure><img src="img/${p[0]}.jpg" srcset="img/${p[0]}-800.webp 800w, img/${p[0]}.webp 1100w" sizes="(max-width:700px) 82vw, 620px" alt="" width="1100" height="550" loading="lazy"><figcaption>${p[1]}</figcaption></figure></button>`).join('');
+$$('[data-photo]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const b=car.children[+a.dataset.photo];$('#interiors').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});setTimeout(()=>{car.scrollTo({left:b.offsetLeft-car.offsetLeft-parseFloat(getComputedStyle(car).paddingLeft),behavior:'smooth'});b.focus({preventScroll:true})},450)}));
+const prev=$('#prev'),next=$('#next');
+const step=()=>car.querySelector('button').offsetWidth+16;
+prev.addEventListener('click',()=>car.scrollBy({left:-step(),behavior:'smooth'}));
+next.addEventListener('click',()=>car.scrollBy({left:step(),behavior:'smooth'}));
+const cn=$('#car-n');
+const upd=()=>{const end=car.scrollLeft+car.clientWidth>=car.scrollWidth-4;prev.disabled=car.scrollLeft<4;next.disabled=end;const i=end?P.length-1:Math.round(car.scrollLeft/step());cn.textContent=`${i+1} / ${P.length}`};
+car.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+
+/* lightbox */
+const lb=$('#lb'),li=$('#lb-img'),lc=$('#lb-cap'),ln=$('#lb-n');let cur=0;
+const src=n=>`img/${n}.webp`;
+const show=i=>{cur=(i+P.length)%P.length;const want=src(P[cur][0]);li.style.opacity=.35;const im=new Image();im.onload=im.onerror=()=>{if(src(P[cur][0])!==want)return;li.src=want;li.alt=P[cur][1];li.style.opacity=1};im.src=want;lc.textContent=P[cur][1];ln.textContent=`${cur+1} of ${P.length}`;[cur+1,cur-1].forEach(j=>{new Image().src=src(P[(j+P.length)%P.length][0])})};
+const close=()=>{if(!lb.open||lb.classList.contains('closing'))return;const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;lb.classList.add('closing');setTimeout(()=>{lb.classList.remove('closing');lb.close()},rm?0:150)};
+lb.addEventListener('close',()=>document.documentElement.classList.remove('locked'));
+car.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.i);lb.showModal();document.documentElement.classList.add('locked');$('#lb-close').focus()});
+$('#lb-prev').addEventListener('click',()=>show(cur-1));$('#lb-next').addEventListener('click',()=>show(cur+1));$('#lb-close').addEventListener('click',close);
+lb.addEventListener('cancel',e=>{e.preventDefault();close()});
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let sx=null;li.addEventListener('pointerdown',e=>{sx=e.clientX});
+li.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1))});
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();next.click()}if(e.key==='ArrowLeft'){e.preventDefault();prev.click()}});
+
+/* form */
+const form=$('#form');
+const setErr=(id,msg)=>{const el=$('#f-'+id);el.setAttribute('aria-invalid',!!msg);$('#e-'+id).textContent=msg||''};
+['name','phone'].forEach(id=>$('#f-'+id).addEventListener('input',()=>{if($('#f-'+id).getAttribute('aria-invalid')==='true')setErr(id,'')}));
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=$('#f-name').value.trim(),phone=$('#f-phone').value.trim(),digits=phone.replace(/\D/g,'');
+  setErr('name',name?'':'Please enter your name.');
+  setErr('phone',digits.length>=10&&digits.length<=15&&/^\+?[\d\s()-]+$/.test(phone)?'':'Enter a 10-digit mobile number, or include your country code (for example +971).');
+  const bad=form.querySelector('[aria-invalid=true]');if(bad){bad.focus();return}
+  const mode=form.querySelector('input[name=mode]:checked').value;
+  const data={name,phone,interest:$('#f-int').value,mode:MODES[mode][0],date:mode==='visit'?$('#f-date').value:'',time:$('#f-time').value,message:$('#f-msg').value.trim()};
+  const summary=[`Request: ${data.mode}`,`Project: ${data.interest}`,`Name: ${name}`,`Phone: ${phone}`,data.date&&`Preferred date: ${data.date}`,data.time&&`Best time: ${data.time}`,data.message&&`Message: ${data.message}`].filter(Boolean).join('\n');
+  const first=name.split(' ')[0];
+  const finish=(title,msg,pending)=>{$('#d-title').textContent=title;$('#d-msg').textContent=msg;$('#d-sum').hidden=!pending;$('#d-ico-use').setAttribute('href',pending?'#i-mail':'#i-check');$('#d-copy').hidden=!pending;$('#d-sum').textContent=summary;form.classList.add('sent');$('#d-title').focus()};
+  const mail=()=>{location.href=`mailto:jayjaybuilders@gmail.com?subject=${encodeURIComponent(data.mode+': '+data.interest)}&body=${encodeURIComponent(summary)}`;finish(`Almost done, ${first}`,'We opened an email with your request. Press send to reach us. If no email app opened, call us, or copy these details and send them any way you like.',true)};
+  const ep=form.dataset.endpoint;
+  if(!ep){mail();return}
+  const btn=$('#f-btn'),label=btn.textContent;btn.disabled=true;btn.textContent='Sending…';
+  fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+    .then(r=>{if(!r.ok)throw 0;finish(`Thank you, ${first}`,'We have your request and will call you shortly to confirm.',false)}).catch(mail).finally(()=>{btn.disabled=false;btn.textContent=label});
+});
+$('#d-copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('#d-sum').textContent);b.textContent='Copied'}catch(_){const sel=getSelection(),rg=document.createRange();rg.selectNodeContents($('#d-sum'));sel.empty?sel.empty():sel.collapse(null);sel.addRange(rg);b.textContent='Selected: copy it now'}setTimeout(()=>{b.textContent='Copy details'},2000)});
+$('#again').addEventListener('click',()=>{form.reset();setMode('visit');syncProject();form.classList.remove('sent');$('#f-name').focus()});
+if(!form.dataset.endpoint)$('#f-note').insertAdjacentText('afterbegin','Your request opens as an email from your device. ');
+$('#f-date').min=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+}
+</script>
+</body>
+</html>
