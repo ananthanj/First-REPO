@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>kadhastree · Jaipur Cotton Churidar Set · Instagram story</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  :root { --w: 1080px; --h: 1920px; }
+  /* Instagram covers roughly the top 220px and bottom 260px with its own UI. */
+  .head { padding-top: 262px; }
+  .head h1 { margin-top: 40px; font-size: 96px; }
+  .head .sub { font-size: 32px; }
+  .price { font-size: 40px; }
+  .cta { font-size: 28px; padding: 17px 36px; }
+  .hero { top: 728px; height: 600px; }
+  .specs { top: 930px; font-size: 22px; }
+  .specs.left { left: 56px; }
+  .specs.right { right: 56px; text-align: right; }
+
+  .details {
+    position: absolute; left: 56px; right: 56px; top: 1380px; z-index: 2;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+  }
+  .details figure { margin: 0; }
+  .details img {
+    display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+    border-radius: var(--radius); background: var(--tile);
+  }
+  .details figcaption {
+    margin-top: 10px; text-align: center;
+    font-size: 20px; font-weight: 500; letter-spacing: -0.01em; color: var(--ink);
+  }
+</style>
+</head>
+<body>
+<main class="frame">
+  <header class="head">
+    <img class="mark" src="assets/logo-ink.png" alt="kadhastree, Stories Untold">
+    <h1>Jaipur cotton.<br>Hand-finished.</h1>
+    <p class="sub">The Churidar Set: kurta, churidar and dupatta.</p>
+    <div class="buy">
+      <span class="price">₹1,500</span>
+      <a class="cta" href="#order">DM to order</a>
+    </div>
+  </header>
+
+  <img class="hero" src="assets/hero-model.jpg" alt="Model wearing the ivory and lavender block-printed Jaipur cotton kurta set with matching dupatta">
+
+  <ul class="specs left">
+    <li><b>Premium cotton</b><span>Soft Jaipur weave</span></li>
+    <li><b>Handwork</b><span>Embroidered neckline</span></li>
+  </ul>
+  <ul class="specs right">
+    <li><b>Sizes M to 3XL</b><span>Kurta, churidar, dupatta</span></li>
+    <li><b>Limited stock</b><span>DM on WhatsApp<br>or Instagram</span></li>
+  </ul>
+
+  <section class="details" aria-label="Details">
+    <figure><img src="assets/detail-neckline.jpg" alt="Hand-embroidered neckline"><figcaption>Embroidered neckline</figcaption></figure>
+    <figure><img src="assets/detail-dupatta.jpg" alt="Block-printed dupatta border"><figcaption>Block-print dupatta</figcaption></figure>
+    <figure><img src="assets/detail-cuff.jpg" alt="Printed sleeve cuff with gold trim"><figcaption>Bordered cuffs</figcaption></figure>
+  </section>
+</main>
+</body>
+</html>

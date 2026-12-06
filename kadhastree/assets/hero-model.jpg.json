@@ -1,0 +1,9 @@
+{
+  "file": "hero-model.jpg",
+  "source": "generated",
+  "model": "nano-banana-pro (Nano Banana Pro) via Runway",
+  "runwayTaskId": "c1805afb-3b22-4a72-abda-bb2bdab556a2",
+  "reference": "kadhastree/src/original-poster.jpg (cropped regions)",
+  "date": "2026-12-06",
+  "prompt": "Studio product photograph of the woman wearing exactly the outfit in @outfit: ivory cotton anarkali kurta with lavender-purple hand block-printed floral motifs, embroidered V-neckline, purple printed border at the hem, sheer lavender printed dupatta draped over one shoulder, ivory straight pants. Use @detail for the exact print and embroidery. Full-length, standing calm and upright, slight three-quarter turn, soft natural smile, centered in frame with generous empty space above the head. Seamless pure very light grey studio backdrop (#f5f5f7) with no visible floor line, soft even diffused light, gentle shadow at the feet only. Minimal premium tech-product photography style, crisp fabric detail, true colours. No text, no props, no logos. [Nano Banana Pro via Runway, task c1805afb-3b22-4a72-abda-bb2bdab556a2; refs cropped from kadhastree/src/original-poster.jpg]"
+}

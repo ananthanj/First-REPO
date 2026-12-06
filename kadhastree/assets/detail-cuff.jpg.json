@@ -1,0 +1,9 @@
+{
+  "file": "detail-cuff.jpg",
+  "source": "generated",
+  "model": "nano-banana-pro (Nano Banana Pro) via Runway",
+  "runwayTaskId": "75e6d5c9-0a6b-4518-b92e-c3687828b5dc",
+  "reference": "kadhastree/src/original-poster.jpg (cropped regions)",
+  "date": "2026-12-06",
+  "prompt": "Tight macro product photograph of the kurta sleeve cuff from @detail, fabric filling the entire frame edge to edge with no background visible: ivory cotton with lavender block-printed flowers above, and across the lower half the purple block-printed border with fine gold stripe trim running horizontally. Soft even diffused studio light, crisp cotton texture, true colours. Minimal premium product photography. No text, no props, no person."
+}
