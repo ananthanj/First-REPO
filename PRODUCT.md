@@ -31,7 +31,6 @@ Hand-finished Jaipur cotton sets (block print plus hand embroidery) at an access
 ## Brand Commitments
 
 - Name and wordmark: kadhastree, tagline "Stories Untold". Logo asset: `kadhastree/assets/logo-ink.png` (keyed from `logo-original.png`) (cropped from the original poster; a vector original is still needed).
-- The user asked for an Apple-website aesthetic for this drop's creative (recorded per surface in `.impeccable/surfaces/`).
 
 ## Evidence on Hand
 
