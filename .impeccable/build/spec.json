@@ -1,0 +1,391 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-06T04:32:06.809Z",
+  "comp": ".impeccable/mocks/decision/d-clean-standard.png",
+  "warnings": [],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 896,
+    "height": 1200
+  },
+  "aspect": 0.7467,
+  "orientation": "portrait",
+  "palette": [
+    {
+      "hex": "#be9b86",
+      "coverage": 0.4521
+    },
+    {
+      "hex": "#82644c",
+      "coverage": 0.3376
+    },
+    {
+      "hex": "#b3885b",
+      "coverage": 0.0879
+    },
+    {
+      "hex": "#7c595f",
+      "coverage": 0.0646
+    },
+    {
+      "hex": "#a47877",
+      "coverage": 0.0577
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0585,
+      "strength": 0.4666
+    }
+  ],
+  "regions": [
+    {
+      "id": "photo",
+      "kind": "image",
+      "note": "full-bleed courtyard photograph of model in kurta set",
+      "grid": "A0:J9",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 896,
+        "h": 1200
+      },
+      "aspect": 0.7467,
+      "palette": [
+        {
+          "hex": "#be9b86",
+          "coverage": 0.4521
+        },
+        {
+          "hex": "#82644c",
+          "coverage": 0.3376
+        },
+        {
+          "hex": "#b3885b",
+          "coverage": 0.0879
+        },
+        {
+          "hex": "#7c595f",
+          "coverage": 0.0646
+        },
+        {
+          "hex": "#a47877",
+          "coverage": 0.0577
+        }
+      ],
+      "detail": {
+        "energy": 15.405
+      },
+      "medium": "raster",
+      "plate": "assets/plates/photo.png",
+      "text": null
+    },
+    {
+      "id": "brand",
+      "kind": "text",
+      "note": "brand mark KADHASTREE",
+      "grid": null,
+      "box": {
+        "x": 0.6417,
+        "y": 0.0875,
+        "w": 0.2344,
+        "h": 0.025
+      },
+      "px": {
+        "x": 575,
+        "y": 105,
+        "w": 210,
+        "h": 30
+      },
+      "aspect": 7,
+      "palette": [
+        {
+          "hex": "#a47d5c",
+          "coverage": 0.7786
+        },
+        {
+          "hex": "#c2ab96",
+          "coverage": 0.1057
+        },
+        {
+          "hex": "#f5f2e3",
+          "coverage": 0.0957
+        },
+        {
+          "hex": "#e9d8bb",
+          "coverage": 0.0171
+        },
+        {
+          "hex": "#e0d0d0",
+          "coverage": 0.0029
+        }
+      ],
+      "detail": {
+        "energy": 32.3277
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 10,
+          "capHeightPx": 19.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.8181,
+          "advTall": 0.8181,
+          "advX": null,
+          "gap": 0.2857,
+          "xRatio": 0.5723,
+          "stemW": 0.1309,
+          "contrast": 1.1447,
+          "serif": 3.2769,
+          "densTall": 0.3652,
+          "densX": null,
+          "weight": 0.3652
+        },
+        "widthClass": "wide",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "headline",
+      "kind": "text",
+      "note": "Jaipur Cotton Churidar Set, two lines",
+      "grid": null,
+      "box": {
+        "x": 0.5859,
+        "y": 0.1208,
+        "w": 0.3404,
+        "h": 0.0875
+      },
+      "px": {
+        "x": 525,
+        "y": 145,
+        "w": 305,
+        "h": 105
+      },
+      "aspect": 2.9048,
+      "palette": [
+        {
+          "hex": "#b48c67",
+          "coverage": 0.7691
+        },
+        {
+          "hex": "#f7f4ef",
+          "coverage": 0.1476
+        },
+        {
+          "hex": "#c9b29e",
+          "coverage": 0.0521
+        },
+        {
+          "hex": "#7f614b",
+          "coverage": 0.0206
+        },
+        {
+          "hex": "#f5e6c8",
+          "coverage": 0.0107
+        }
+      ],
+      "detail": {
+        "energy": 30.9159
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 22,
+          "capHeightPx": 38.3,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6133,
+          "advTall": 0.6659,
+          "advX": 0.6133,
+          "gap": 0.0784,
+          "xRatio": 0.6992,
+          "stemW": 0.1235,
+          "contrast": 2.5902,
+          "serif": 1.7545,
+          "densTall": 0.3678,
+          "densX": 0.3979,
+          "weight": 0.3678
+        },
+        "widthClass": "normal",
+        "weightClass": "regular",
+        "chosen": {
+          "family": "Playfair Display",
+          "weight": 400,
+          "fontSizePx": 53,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 12,
+            "capHeightPx": 38.5,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.623,
+            "advTall": 0.7788,
+            "advX": 0.623,
+            "gap": 0.0779,
+            "xRatio": 0.7269,
+            "stemW": 0.1262,
+            "contrast": 2.915,
+            "serif": null,
+            "densTall": 0.3018,
+            "densX": 0.3822,
+            "weight": 0.3018
+          },
+          "stamp": "0973e616a693"
+        }
+      }
+    },
+    {
+      "id": "price",
+      "kind": "text",
+      "note": "price 1,500 rupees",
+      "grid": null,
+      "box": {
+        "x": 0.6808,
+        "y": 0.225,
+        "w": 0.1563,
+        "h": 0.0375
+      },
+      "px": {
+        "x": 610,
+        "y": 270,
+        "w": 140,
+        "h": 45
+      },
+      "aspect": 3.1111,
+      "palette": [
+        {
+          "hex": "#bc997b",
+          "coverage": 0.617
+        },
+        {
+          "hex": "#86684a",
+          "coverage": 0.1915
+        },
+        {
+          "hex": "#f8f6ee",
+          "coverage": 0.1461
+        },
+        {
+          "hex": "#d8c7b2",
+          "coverage": 0.0411
+        },
+        {
+          "hex": "#c8b8b8",
+          "coverage": 0.0043
+        }
+      ],
+      "detail": {
+        "energy": 15.4157
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 5,
+          "capHeightPx": 26.6,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7132,
+          "advTall": 0.7132,
+          "advX": null,
+          "gap": 0.1501,
+          "xRatio": 0.6324,
+          "stemW": 0.1444,
+          "contrast": 1.116,
+          "serif": null,
+          "densTall": 0.5389,
+          "densX": null,
+          "weight": 0.5389
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "action",
+      "kind": "control",
+      "note": "DM to order",
+      "grid": null,
+      "box": {
+        "x": 0.4018,
+        "y": 0.9542,
+        "w": 0.1953,
+        "h": 0.0333
+      },
+      "px": {
+        "x": 360,
+        "y": 1145,
+        "w": 175,
+        "h": 40
+      },
+      "aspect": 4.375,
+      "palette": [
+        {
+          "hex": "#70564a",
+          "coverage": 0.8608
+        },
+        {
+          "hex": "#f0e9e8",
+          "coverage": 0.086
+        },
+        {
+          "hex": "#a39490",
+          "coverage": 0.0351
+        },
+        {
+          "hex": "#c2bcaf",
+          "coverage": 0.0133
+        },
+        {
+          "hex": "#807c6c",
+          "coverage": 0.0048
+        }
+      ],
+      "detail": {
+        "energy": 27.2059
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    }
+  ],
+  "compSha256": "e8484731c1a85853f60f155612d32667208189b3a21702bd886201668bac5ef4",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "3dc2d171cdd80aff055d1e7c3a4a2ad44615513295cea85d467f3a54b0f9354f"
+  }
+}

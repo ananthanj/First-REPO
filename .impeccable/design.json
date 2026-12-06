@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T04:38:09.410243Z",
+  "title": "Design System: Kadhastree",
+  "extensions": {
+    "colorMeta": {
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Ivory",
+        "canonical": "#fbf6ee",
+        "tonalRamp": [
+          "#3d3a35",
+          "#5c5850",
+          "#7d786e",
+          "#a09a8f",
+          "#c3bdb1",
+          "#ddd7cb",
+          "#efe9df",
+          "#fbf6ee"
+        ]
+      },
+      "aubergine-ink": {
+        "role": "neutral",
+        "displayName": "Aubergine Ink",
+        "canonical": "#2b1d28",
+        "tonalRamp": [
+          "#1a1118",
+          "#2b1d28",
+          "#433040",
+          "#5a4253",
+          "#78606f",
+          "#9a8492",
+          "#c2b2bd",
+          "#e8dfe5"
+        ]
+      },
+      "aubergine-soft": {
+        "role": "neutral",
+        "displayName": "Aubergine Soft",
+        "canonical": "#5a4253"
+      },
+      "print-purple": {
+        "role": "primary",
+        "displayName": "Print Purple",
+        "canonical": "#6f4a8e",
+        "tonalRamp": [
+          "#2a1a38",
+          "#3f2853",
+          "#56376f",
+          "#6f4a8e",
+          "#8a68a8",
+          "#a88ac1",
+          "#c9b4da",
+          "#ebe2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Headline",
+        "purpose": "Product name on every board."
+      },
+      "price": {
+        "displayName": "Price",
+        "purpose": "₹ price, tabular numerals."
+      },
+      "label": {
+        "displayName": "Action",
+        "purpose": "DM to order."
+      },
+      "tagline": {
+        "displayName": "Logo tagline",
+        "purpose": "Stories Untold, only inside the logo lockup."
+      }
+    },
+    "shadows": [
+      {
+        "name": "type-on-photo",
+        "value": "0 2px 14px rgba(43,29,40,.35)",
+        "purpose": "Soft text shadow for ivory type over photographs."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "feed-post",
+        "value": "1080x1350"
+      },
+      {
+        "name": "story",
+        "value": "1080x1920"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "DM to order, solid",
+      "kind": "button",
+      "refersTo": "cta-solid",
+      "description": "Primary action on light grounds and open floor.",
+      "html": "<span class=\"ds-cta\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 5.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5V17.5H4A1.5 1.5 0 0 1 2.5 16V7A1.5 1.5 0 0 1 4 5.5z\" stroke-linejoin=\"round\"/></svg>DM to order</span>",
+      "css": ".ds-cta{display:inline-flex;align-items:center;gap:.55em;font-family:Montserrat,system-ui,sans-serif;font-weight:600;font-size:21px;letter-spacing:.14em;text-transform:uppercase;color:#fbf6ee;background:#6f4a8e;padding:17px 30px;border-radius:999px;transition:background .2s}.ds-cta:hover{background:#56376f}.ds-cta:focus-visible{outline:2px solid #2b1d28;outline-offset:3px}"
+    },
+    {
+      "name": "DM to order, on photo",
+      "kind": "button",
+      "refersTo": "cta-on-photo",
+      "description": "Action inside a lockup over a photograph.",
+      "html": "<span class=\"ds-cta-photo\">DM to order</span>",
+      "css": ".ds-cta-photo{display:inline-flex;align-items:center;font-family:Montserrat,system-ui,sans-serif;font-weight:600;font-size:21px;letter-spacing:.14em;text-transform:uppercase;color:#fbf6ee;background:rgba(43,29,40,.28);border:1.5px solid rgba(251,246,238,.85);padding:17px 30px;border-radius:999px}.ds-cta-photo:hover{background:rgba(43,29,40,.45)}"
+    },
+    {
+      "name": "Info band",
+      "kind": "custom",
+      "refersTo": "info-band",
+      "description": "Ivory band holding title, price and action under a close-up photo.",
+      "html": "<div class=\"ds-band\"><div><div class=\"ds-band-title\">Jaipur Cotton Churidar Set</div><div class=\"ds-band-price\">₹1,500</div></div><span class=\"ds-band-cta\">DM to order</span></div>",
+      "css": ".ds-band{display:flex;align-items:center;justify-content:space-between;gap:40px;background:#fbf6ee;color:#2b1d28;padding:40px 64px}.ds-band-title{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:50px;line-height:1.04}.ds-band-price{font-family:Montserrat,sans-serif;font-weight:500;font-size:34px;color:#6f4a8e;margin-top:12px}.ds-band-cta{font-family:Montserrat,sans-serif;font-weight:600;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:#fbf6ee;background:#6f4a8e;padding:20px 28px;border-radius:999px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The garment is the argument",
+    "overview": "One full-bleed, warm, natural-light photograph of the real piece per creative; type only where the photo leaves room; no frames, badges or ornament.",
+    "keyCharacteristics": [
+      "Full-bleed garment photography",
+      "Playfair Display headline with Montserrat details",
+      "Purple taken from the print itself",
+      "One lockup per board"
+    ],
+    "rules": [
+      {
+        "name": "The photo-first rule",
+        "body": "Type never sits on the model or garment; change the photo or layout instead.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Use the real garment as the reference for every generated photo",
+      "State only confirmed facts"
+    ],
+    "donts": [
+      "Don't add unconfirmed sizes or craft claims",
+      "Don't use ornate gold frames, parchment or price badges"
+    ]
+  }
+}

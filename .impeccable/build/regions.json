@@ -1,0 +1,7 @@
+{ "regions": [
+  { "id": "photo", "kind": "image", "grid": "A0:J9", "note": "full-bleed courtyard photograph of model in kurta set" },
+  { "id": "brand", "kind": "text", "pixelBox": {"x": 575, "y": 105, "w": 210, "h": 30}, "note": "brand mark KADHASTREE" },
+  { "id": "headline", "kind": "text", "pixelBox": {"x": 525, "y": 145, "w": 305, "h": 105}, "note": "Jaipur Cotton Churidar Set, two lines" },
+  { "id": "price", "kind": "text", "pixelBox": {"x": 610, "y": 270, "w": 140, "h": 45}, "note": "price 1,500 rupees" },
+  { "id": "action", "kind": "control", "pixelBox": {"x": 360, "y": 1145, "w": 175, "h": 40}, "note": "DM to order" }
+] }
