@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .canvas { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: var(--ivory); }
+  .photo { position: absolute; left: 0; top: 0; width: 1080px; height: 1260px; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 30%; }
+  .photo::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(38,42,30,.55) 0%, rgba(38,42,30,0) 22%, rgba(38,42,30,0) 80%, rgba(38,42,30,.2) 100%); }
+  .top { position: absolute; top: 260px; left: 72px; right: 72px; display: flex; justify-content: space-between; align-items: center; z-index: 2; }
+  .top .brand { color: var(--paper); font-size: 46px; }
+  .tag { background: var(--paper); color: var(--olive); font-size: 20px; font-weight: 500; letter-spacing: .3em; text-transform: uppercase; padding: 16px 26px; border-radius: 999px; }
+  .panel {
+    position: absolute; left: 0; right: 0; top: 1130px; bottom: 0; background: var(--ivory);
+    border-radius: 72px 72px 0 0; padding: 70px 72px 0;
+  }
+  .row { display: flex; justify-content: space-between; align-items: flex-end; }
+  h1 { font-family: Cormorant; font-weight: 500; font-size: 92px; line-height: .95; }
+  h1 em { font-style: italic; color: var(--olive); }
+  .price { text-align: right; }
+  .price .lbl { font-size: 17px; letter-spacing: .3em; text-transform: uppercase; color: var(--olive); }
+  .price .amt { font-family: Cormorant; font-weight: 600; font-size: 104px; line-height: 1; }
+  .chips { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 44px; }
+  .chip { font-size: 23px; padding: 14px 24px; border-radius: 999px; background: var(--sage-soft); color: var(--olive); }
+  .cta { margin-top: 48px; display: flex; align-items: center; justify-content: center; height: 108px; border-radius: 999px; background: var(--olive); color: var(--paper); font-size: 24px; font-weight: 500; letter-spacing: .3em; text-transform: uppercase; }
+</style></head>
+<body><div class="canvas">
+  <div class="photo"><img src="product.jpg" alt=""></div>
+  <div class="top"><div class="brand">kadhastree</div><div class="tag">New arrival</div></div>
+  <div class="panel">
+    <div class="row">
+      <h1>Jaipur cotton<br><em>co-ord set</em></h1>
+      <div class="price"><div class="lbl">Only</div><div class="amt">₹900</div></div>
+    </div>
+    <div class="chips">
+      <span class="chip">Pure Jaipur cotton</span>
+      <span class="chip">Ivory &amp; sage block print</span>
+      <span class="chip">Sleeves attached inside</span>
+      <span class="chip">Sizes M – 3XL</span>
+    </div>
+    <div class="cta">DM to order</div>
+  </div>
+</div></body></html>
